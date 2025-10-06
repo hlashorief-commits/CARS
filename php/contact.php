@@ -1,0 +1,3 @@
+<?php
+if($_SERVER['REQUEST_METHOD']==='POST'){
+$name=trim($_POST['name']);$email=trim($_POST['email']);$message=trim($_POST['message']);if(!$name||!$email||!$message){echo 'الرجاء ملء جميع الحقول.';exit;} $to='info@cars-company.local';$subject='رسالة من موقع CARS — '.$name;$body="اسم: $name\nإيميل: $email\n\nرسالة:\n$message";$headers="From: $name <$email>\r\n";$sent=mail($to,$subject,$body,$headers);echo $sent?'شكرًا! تم إرسال رسالتك بنجاح.':'حدث خطأ أثناء الإرسال.';}else{echo 'طلب غير صالح.';}?>

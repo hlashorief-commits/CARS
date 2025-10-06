@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>تواصل معنا — CARS</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body dir="rtl">
+  <header class="site-header">
+    <div class="container">
+      <img src="images/logo.png" alt="CARS logo" class="logo">
+      <nav class="main-nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن الشركة</a>
+        <a href="gallery.html">المعرض</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container content contact-page">
+    <h1>تواصل معنا</h1>
+    <p>تقدر تبعتلنا رسالة وإحنا هنرد عليك في أقرب وقت. رقمنا: <strong>01117734724</strong></p>
+    <form action="php/contact.php" method="post" class="contact-form">
+      <label>الاسم<input type="text" name="name" required></label>
+      <label>الإيميل<input type="email" name="email" required></label>
+      <label>الرسالة<textarea name="message" required></textarea></label>
+      <button type="submit" class="btn">إرسال</button>
+    </form>
+    <div class="quick-contact">
+      <p>أو اتصل عبر الهاتف / واتساب:</p>
+      <a class="btn" href="tel:+201117734724">اتصال مباشر</a>
+      <a class="btn outline" href="https://wa.me/201117734724" target="_blank">مراسلة واتساب</a>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container"><p>© CARS</p></div></footer>
+</body>
+</html>
